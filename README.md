@@ -6,7 +6,7 @@ Software Developer
 
 * 🌍  I'm based in India
 * ✉️  You can contact me at [ak8893143@gmail.com](mailto:ak8893143@gmail.com)
-* 🧠  I'm currently learning Gen AI and how to integrate AI into full-stack web apps, alongside DSA in C++
+* 🧠  I'm currently learning Gen AI and how to integrate AI into full-stack web apps.
 * 👥  I'm looking to collaborate on Full-stack web apps (JavaScript, Node.js, Express, MongoDB), open-source projects, and hackathons
 * 💬  Ask me about Running on clean dark UIs, late-night debugging, and good music.
 
